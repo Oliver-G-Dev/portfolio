@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the layout match the phone's screen width. Without this, mobile shows a zoomed-out desktop page. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oliver Garcia | IT Student and Operations Lead</title>
+  <meta name="description" content="Oliver Garcia: Computer Information Technology student at FSCJ and operations lead at Amazon in Jacksonville, FL.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Archivo: one font family. Its width axis lets the name stretch wide like print on a shipping label. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;display=swap">
+
+  <!-- Relative path (no leading slash) so it still works under /portfolio/ on GitHub Pages -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Lets keyboard users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#top">Oliver Garcia</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: styled like a shipping label to tell the story in one glance: from the warehouse floor to IT -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="label">
+          <dl class="label-route">
+            <div class="label-field">
+              <dt>From</dt>
+              <dd>Amazon fulfillment floor, <span class="nowrap">Jacksonville, FL</span></dd>
+            </div>
+            <div class="label-field">
+              <dt>To</dt>
+              <dd>IT and software teams</dd>
+            </div>
+          </dl>
+
+          <div class="label-main">
+            <h1 id="hero-name">Oliver Garcia</h1>
+            <p class="label-summary">
+              Operations lead at Amazon and IT student at FSCJ. I fix the equipment that keeps
+              a 24/7 floor moving, and I'm learning Python to build software of my own.
+            </p>
+          </div>
+
+          <div class="label-footer">
+            <dl class="label-details">
+              <div class="label-field">
+                <dt>Contents</dt>
+                <dd>Python, HTML, CSS, hardware troubleshooting, 7 years of operations leadership</dd>
+              </div>
+              <div class="label-field">
+                <dt>Expected arrival</dt>
+                <dd>Fall 2027, A.S. in Computer Information Technology</dd>
+              </div>
+            </dl>
+            <!-- Decorative barcode drawn with CSS; hidden from screen readers -->
+            <div class="barcode" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See my projects</a>
+          <a class="button button-secondary" href="mailto:oliver.g.dev@gmail.com">Email me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container section-grid">
+        <h2 id="about-title">About</h2>
+        <div class="section-body prose">
+          <p>
+            I've spent seven years on Amazon fulfillment floors, where I lead 80+ associates a shift
+            in a 24/7 operation. When floor IT equipment fails, I'm usually the one who finds the cause
+            and gets it working again, and that's the part of the job that pulled me toward IT.
+          </p>
+          <p>
+            I'm now studying Computer Information Technology at Florida State College at Jacksonville
+            and working through Harvard's CS50P to learn Python. My goal is to move from keeping
+            technology running to building it.
+          </p>
+          <p>I'm bilingual in English and Spanish.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container section-grid">
+        <h2 id="experience-title">Experience</h2>
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="timeline-item">
+              <p class="timeline-date">March 2019 to present</p>
+              <h3>Process Assistant, Amazon</h3>
+              <p class="timeline-place">Jacksonville, FL and Pineville, NC</p>
+              <ul class="bullets">
+                <li>Diagnose floor IT equipment failures and make basic repairs on the spot, saving about 30 minutes of downtime per incident.</li>
+                <li>Document and escalate bigger issues through ServiceNow so IT can pick up where the floor left off.</li>
+                <li>Lead daily operations for 80+ associates per shift and train new hires on safety and equipment.</li>
+              </ul>
+            </li>
+            <li class="timeline-item">
+              <p class="timeline-date">April 2018 to March 2019</p>
+              <h3>Loader, UPS</h3>
+              <p class="timeline-place">Jacksonville, FL</p>
+              <ul class="bullets">
+                <li>Loaded and sorted high package volumes against daily shipment deadlines.</li>
+              </ul>
+            </li>
+          </ol>
+
+          <h3 class="subheading">Education</h3>
+          <p class="education">
+            <strong>A.S., Computer Information Technology</strong><br>
+            Florida State College at Jacksonville, expected Fall 2027
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container section-grid">
+        <h2 id="projects-title">Projects</h2>
+        <ul class="project-list section-body">
+          <li class="project">
+            <div class="project-head">
+              <h3>This portfolio</h3>
+              <p class="project-status">Live</p>
+            </div>
+            <p>Plain HTML and CSS with no frameworks. Built mobile-first and deployed with GitHub Pages.</p>
+            <p class="project-tools">HTML, CSS, Git, GitHub Pages</p>
+            <a class="project-link" href="https://github.com/Oliver-G-Dev/portfolio">View the code on GitHub</a>
+          </li>
+          <li class="project">
+            <div class="project-head">
+              <h3>Python with CS50P</h3>
+              <p class="project-status">In progress</p>
+            </div>
+            <p>Working through Harvard's introduction to programming with Python, one problem set at a time.</p>
+            <p class="project-tools">Python, VS Code, Git</p>
+          </li>
+          <li class="project">
+            <div class="project-head">
+              <h3>Windows disk management lab</h3>
+              <p class="project-status">Completed</p>
+            </div>
+            <p>Created and formatted partitions, converted FAT to NTFS, and converted basic disks to dynamic using Disk Management and diskpart.</p>
+            <p class="project-tools">Windows, Disk Management, diskpart</p>
+          </li>
+          <li class="project">
+            <div class="project-head">
+              <h3>Web Technologies study system</h3>
+              <p class="project-status">Ongoing</p>
+            </div>
+            <p>Topic-based notes in Obsidian with a map of content, a glossary, common mistakes to avoid, and Anki flashcards for HTML and web fundamentals.</p>
+            <p class="project-tools">Obsidian, Markdown, Anki</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container section-grid">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skills section-body">
+          <div class="skill-group">
+            <dt>Programming and web</dt>
+            <dd>Python, HTML, CSS</dd>
+          </div>
+          <div class="skill-group">
+            <dt>IT and support</dt>
+            <dd>Hardware troubleshooting, root-cause diagnosis, incident documentation and escalation, Windows disk management, asset audits</dd>
+          </div>
+          <div class="skill-group">
+            <dt>Tools</dt>
+            <dd>Git, GitHub, VS Code, ServiceNow, Microsoft Office, Google Workspace, Windows, macOS</dd>
+          </div>
+          <div class="skill-group">
+            <dt>AI tools</dt>
+            <dd>ChatGPT, Claude, Gemini, Copilot</dd>
+          </div>
+          <div class="skill-group">
+            <dt>Working with people</dt>
+            <dd>Training and onboarding, cross-team communication, leading shifts of 80+, English and Spanish</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container section-grid">
+        <h2 id="contact-title">Contact</h2>
+        <div class="section-body">
+          <p class="contact-intro">Open to IT and software internships. Email is the fastest way to reach me.</p>
+          <a class="contact-email" href="mailto:oliver.g.dev@gmail.com">oliver.g.dev@gmail.com</a>
+          <ul class="contact-links">
+            <li><a href="https://github.com/Oliver-G-Dev">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Oliver Garcia. Jacksonville, Florida.</p>
+    </div>
+  </footer>
+</body>
+</html>
