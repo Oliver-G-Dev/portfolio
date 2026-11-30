@@ -1,55 +1,22 @@
-/* =========================================================
-   Oliver Garcia portfolio
-   Design idea: the hero is a shipping label (from the warehouse
-   floor to IT). Everything else stays quiet so the label stands out.
-   ========================================================= */
-
-/* ---------- 1. Design tokens ----------
-   One place for colors, fonts and spacing, so the whole site stays consistent. */
-:root {
-  /* Colors (all text colors pass WCAG AA contrast, 4.5:1 or better) */
-  --ink: #1e2329;      /* main text, borders, buttons. 15.8:1 on white */
-  --muted: #555e68;    /* dates and secondary text. 6.6:1 on white */
-  --accent: #0b5c78;   /* links. 7.5:1 on white */
-  --kraft: #c49a6c;    /* cardboard brown behind the label */
-  --paper: #ffffff;    /* label and page background */
-  --alt: #f3f4f2;      /* every other section, to separate them */
-  --rule: #d5d9dd;     /* light dividers */
-
-  /* Type: one family. Width changes (font-stretch) do the work instead of a second font. */
-  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
-
-  /* Spacing scale: multiples of 8px */
-  --space-1: 0.5rem;  /* 8px  */
-  --space-2: 1rem;    /* 16px */
-  --space-3: 1.5rem;  /* 24px */
-  --space-4: 2rem;    /* 32px */
-  --space-6: 3rem;    /* 48px */
-  --space-8: 4rem;    /* 64px */
-  --space-12: 6rem;   /* 96px */
-
-  --max-width: 68rem; /* about 1088px */
-}
-
-/* ---------- 2. Base ---------- */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
+/* Page styles */
 body {
   margin: 0;
-  font-family: var(--font);
-  font-size: 1.0625rem; /* 17px on phones */
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem; 
   line-height: 1.6;
-  color: var(--ink);
-  background: var(--paper);
+  color: #1e2329;
+  background: #ffffff;
 }
 
 @media (min-width: 48rem) {
   body {
-    font-size: 1.125rem; /* 18px on larger screens */
+    font-size: 1.125rem; 
   }
 }
 
@@ -61,11 +28,11 @@ h3 {
 }
 
 p {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 1rem;
 }
 
 a {
-  color: var(--accent);
+  color: #0b5c78;
   text-underline-offset: 0.2em;
 }
 
@@ -73,9 +40,8 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 
-/* Visible focus ring for keyboard users. Ink color is readable on white and on kraft. */
 a:focus-visible {
-  outline: 3px solid var(--ink);
+  outline: 3px solid #1e2329;
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -90,76 +56,73 @@ img {
 }
 
 .container {
-  max-width: var(--max-width);
+  max-width: 68rem;
   margin: 0 auto;
-  padding: 0 var(--space-3);
+  padding: 0 1.5rem;
 }
 
-/* Skip link: hidden until a keyboard user tabs to it */
 .skip-link {
   position: absolute;
-  left: var(--space-2);
+  left: 1rem;
   top: -4rem;
-  padding: var(--space-1) var(--space-2);
-  background: var(--ink);
-  color: var(--paper);
+  padding: 0.5rem 1rem;
+  background: #1e2329;
+  color: #ffffff;
   z-index: 10;
 }
 
 .skip-link:focus {
-  top: var(--space-2);
+  top: 1rem;
 }
 
-/* ---------- 3. Header ---------- */
+/* Navigation */
 .site-header {
-  border-bottom: 1px solid var(--rule);
-  background: var(--paper);
+  border-bottom: 1px solid #d5d9dd;
+  background: #ffffff;
 }
 
 .header-inner {
   display: flex;
-  flex-wrap: wrap; /* the menu drops under the name on small phones */
+  flex-wrap: wrap; 
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-1) var(--space-4);
-  padding-top: var(--space-2);
-  padding-bottom: var(--space-2);
+  gap: 0.5rem 2rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
 }
 
 .site-name {
   font-weight: 800;
-  font-stretch: 112%;
   font-size: 1.125rem;
-  color: var(--ink);
+  color: #1e2329;
   text-decoration: none;
 }
 
 .nav-list {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-1) var(--space-3);
+  gap: 0.5rem 1.5rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .nav-list a {
-  color: var(--ink);
+  color: #1e2329;
   text-decoration: none;
   font-size: 1rem;
-  /* Padding makes each link a bigger tap target on phones */
+
   display: inline-block;
-  padding: var(--space-1) 0;
+  padding: 0.5rem 0;
 }
 
 .nav-list a:hover {
   text-decoration: underline;
 }
 
-/* Small phones: tighter menu so all five links fit on one line */
 @media (max-width: 30rem) {
   .nav-list {
-    gap: var(--space-1) 0.75rem;
+    gap: 0.5rem 0.75rem;
   }
 
   .nav-list a {
@@ -167,20 +130,19 @@ img {
   }
 }
 
-/* ---------- 4. Hero: the shipping label ---------- */
+/* Shipping label */
 .hero {
-  background: var(--kraft);
-  padding: var(--space-6) 0;
+  background: #c49a6c;
+  padding: 3rem 0;
 }
 
 .label {
   max-width: 48rem;
-  background: var(--paper);
-  border: 3px solid var(--ink);
+  background: #ffffff;
+  border: 3px solid #1e2329;
   border-radius: 6px;
 }
 
-/* dl/dt/dd reset for the label fields */
 .label dl,
 .label dd {
   margin: 0;
@@ -189,8 +151,7 @@ img {
 .label-field dt {
   font-size: 0.8125rem;
   font-weight: 700;
-  font-stretch: 80%;
-  color: var(--muted);
+  color: #555e68;
 }
 
 .label-field dd {
@@ -198,33 +159,30 @@ img {
   line-height: 1.35;
 }
 
-/* From / To row: stacked on phones, side by side on wider screens */
 .label-route {
   display: grid;
   grid-template-columns: 1fr;
-  border-bottom: 3px solid var(--ink);
+  border-bottom: 3px solid #1e2329;
 }
 
 .label-route .label-field {
-  padding: var(--space-2) var(--space-3);
+  padding: 1rem 1.5rem;
 }
 
 .label-route .label-field + .label-field {
-  border-top: 2px solid var(--ink);
+  border-top: 2px solid #1e2329;
 }
 
 .label-main {
-  padding: var(--space-4) var(--space-3);
-  border-bottom: 3px solid var(--ink);
+  padding: 2rem 1.5rem;
+  border-bottom: 3px solid #1e2329;
 }
 
-/* The name is the one bold move on the page: extra wide and heavy, like label print */
 .label-main h1 {
-  font-size: clamp(2.5rem, 9vw, 5rem);
+  font-size: 2.5rem;
   font-weight: 800;
-  font-stretch: 125%;
   letter-spacing: -0.01em;
-  margin-bottom: var(--space-2);
+  margin-bottom: 1rem;
 }
 
 .label-summary {
@@ -235,29 +193,19 @@ img {
 .label-footer {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--space-3);
-  padding: var(--space-3);
+  gap: 1.5rem;
+  padding: 1.5rem;
 }
 
 .label-details {
   display: grid;
-  gap: var(--space-2);
+  gap: 1rem;
 }
 
-/* Barcode drawn with stripes, no image needed */
 .barcode {
   height: 4rem;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--ink) 0 3px,
-    transparent 3px 5px,
-    var(--ink) 5px 6px,
-    transparent 6px 9px,
-    var(--ink) 9px 13px,
-    transparent 13px 15px,
-    var(--ink) 15px 16px,
-    transparent 16px 20px
-  );
+  background-image: url("barcode.svg");
+  background-repeat: repeat-x;
 }
 
 @media (min-width: 40rem) {
@@ -267,17 +215,17 @@ img {
 
   .label-route .label-field + .label-field {
     border-top: 0;
-    border-left: 2px solid var(--ink);
+    border-left: 2px solid #1e2329;
   }
 
   .label-main {
-    padding: var(--space-6) var(--space-4);
+    padding: 3rem 2rem;
   }
 
   .label-route .label-field,
   .label-footer {
-    padding-left: var(--space-4);
-    padding-right: var(--space-4);
+    padding-left: 2rem;
+    padding-right: 2rem;
   }
 
   .label-footer {
@@ -286,18 +234,18 @@ img {
   }
 }
 
-/* Buttons under the label */
+/* Buttons */
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-top: var(--space-4);
+  gap: 1rem;
+  margin-top: 2rem;
 }
 
 .button {
   display: inline-block;
-  padding: 0.875rem var(--space-3);
-  border: 2px solid var(--ink);
+  padding: 0.875rem 1.5rem;
+  border: 2px solid #1e2329;
   border-radius: 6px;
   font-weight: 700;
   font-size: 1rem;
@@ -306,54 +254,52 @@ img {
 }
 
 .button-primary {
-  background: var(--ink);
-  color: var(--paper);
+  background: #1e2329;
+  color: #ffffff;
 }
 
 .button-primary:hover {
-  background: var(--paper);
-  color: var(--ink);
+  background: #ffffff;
+  color: #1e2329;
 }
 
 .button-secondary {
-  background: var(--paper);
-  color: var(--ink);
+  background: #ffffff;
+  color: #1e2329;
 }
 
 .button-secondary:hover {
-  background: var(--ink);
-  color: var(--paper);
+  background: #1e2329;
+  color: #ffffff;
 }
 
-/* ---------- 5. Sections ---------- */
+/* Page sections */
 .section {
-  padding: var(--space-8) 0;
+  padding: 4rem 0;
 }
 
 .section-alt {
-  background: var(--alt);
+  background: #f3f4f2;
 }
 
-/* Heading and content stack on phones; heading sits in a left column on desktop */
 .section-grid {
   display: grid;
-  gap: var(--space-3);
+  gap: 1.5rem;
 }
 
 .section h2 {
   font-size: 2rem;
   font-weight: 800;
-  font-stretch: 112%;
 }
 
 @media (min-width: 56rem) {
   .section {
-    padding: var(--space-12) 0;
+    padding: 6rem 0;
   }
 
   .section-grid {
     grid-template-columns: 14rem 1fr;
-    gap: var(--space-6);
+    gap: 3rem;
   }
 
   .section h2 {
@@ -361,7 +307,6 @@ img {
   }
 }
 
-/* Keeps paragraphs under about 70 characters per line so they're easy to read */
 .section-body {
   max-width: 42rem;
 }
@@ -370,7 +315,7 @@ img {
   margin-bottom: 0;
 }
 
-/* ---------- 6. Experience ---------- */
+/* Experience */
 .timeline {
   list-style: none;
   margin: 0;
@@ -378,13 +323,9 @@ img {
 }
 
 .timeline-item {
-  padding-left: var(--space-3);
-  border-left: 3px solid var(--ink);
-  padding-bottom: var(--space-4);
-}
-
-.timeline-item + .timeline-item {
-  padding-top: 0;
+  padding-left: 1.5rem;
+  border-left: 3px solid #1e2329;
+  padding-bottom: 2rem;
 }
 
 .timeline-item h3 {
@@ -395,13 +336,13 @@ img {
 
 .timeline-date,
 .timeline-place {
-  color: var(--muted);
+  color: #555e68;
   font-size: 0.9375rem;
   margin-bottom: 0.25rem;
 }
 
 .timeline-place {
-  margin-bottom: var(--space-2);
+  margin-bottom: 1rem;
 }
 
 .bullets {
@@ -410,20 +351,20 @@ img {
 }
 
 .bullets li + li {
-  margin-top: var(--space-1);
+  margin-top: 0.5rem;
 }
 
 .subheading {
   font-size: 1.3125rem;
   font-weight: 700;
-  margin: var(--space-4) 0 var(--space-1);
+  margin: 2rem 0 0.5rem;
 }
 
 .education {
   margin: 0;
 }
 
-/* ---------- 7. Projects ---------- */
+/* Projects */
 .project-list {
   list-style: none;
   margin: 0;
@@ -431,8 +372,8 @@ img {
 }
 
 .project {
-  padding: var(--space-4) 0;
-  border-top: 1px solid var(--rule);
+  padding: 2rem 0;
+  border-top: 1px solid #d5d9dd;
 }
 
 .project:first-child {
@@ -449,8 +390,8 @@ img {
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.25rem var(--space-2);
-  margin-bottom: var(--space-1);
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .project h3 {
@@ -462,23 +403,23 @@ img {
   margin: 0;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--muted);
+  color: #555e68;
 }
 
 .project-tools {
   font-size: 0.9375rem;
-  color: var(--muted);
+  color: #555e68;
 }
 
 .project-link {
   font-weight: 600;
 }
 
-/* ---------- 8. Skills ---------- */
+/* Skills */
 .skills {
   margin: 0;
   display: grid;
-  gap: var(--space-3);
+  gap: 1.5rem;
 }
 
 .skill-group dt {
@@ -490,14 +431,13 @@ img {
   margin: 0;
 }
 
-/* ---------- 9. Contact ---------- */
+/* Contact */
 .contact-email {
   display: inline-block;
-  font-size: clamp(1.25rem, 5vw, 2rem);
+  font-size: 1.25rem;
   font-weight: 700;
-  font-stretch: 112%;
-  overflow-wrap: anywhere; /* long email never overflows a small screen */
-  margin-bottom: var(--space-3);
+  overflow-wrap: anywhere; 
+  margin-bottom: 1.5rem;
 }
 
 .contact-links {
@@ -505,18 +445,18 @@ img {
   margin: 0;
   padding: 0;
   display: flex;
-  gap: var(--space-3);
+  gap: 1.5rem;
 }
 
 .contact-links a {
   font-weight: 600;
 }
 
-/* ---------- 10. Footer ---------- */
+/* Footer */
 .site-footer {
-  border-top: 1px solid var(--rule);
-  padding: var(--space-4) 0;
-  color: var(--muted);
+  border-top: 1px solid #d5d9dd;
+  padding: 2rem 0;
+  color: #555e68;
   font-size: 0.9375rem;
 }
 
@@ -524,8 +464,6 @@ img {
   margin: 0;
 }
 
-/* ---------- 11. Motion ---------- */
-/* Smooth scrolling for menu links, only for people who haven't asked for reduced motion */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -536,4 +474,10 @@ img {
   .button {
     transition: none;
   }
+}
+
+/* Larger screens */
+@media (min-width: 40rem) {
+  .label-main h1 { font-size: 4rem; }
+  .contact-email { font-size: 1.75rem; }
 }

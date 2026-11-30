@@ -7,7 +7,7 @@ A one-page portfolio for my work in IT and programming. Plain HTML and CSS, no f
 ## Built with
 
 - HTML5 (semantic elements: `header`, `nav`, `main`, `section`, `footer`)
-- CSS3 (custom properties, Flexbox, Grid, media queries)
+- CSS3 (Flexbox, Grid, media queries)
 - [Archivo](https://fonts.google.com/specimen/Archivo) from Google Fonts
 - Git and GitHub Pages
 
@@ -18,6 +18,7 @@ portfolio/
 ├── index.html    page content
 ├── style.css     all styling
 ├── favicon.svg   browser tab icon
+├── barcode.svg   decorative barcode
 └── README.md     this file
 ```
 
